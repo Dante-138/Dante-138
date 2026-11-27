@@ -17,7 +17,7 @@ I prove the logic on the PC before it touches a board, and the same checks run i
 - **Quality and CI:** GitHub Actions, ASan, UBSan, cppcheck, ruff, pytest, Dependabot
 - **Tools:** Git, Docker, J-Link, nrfjprog, CMake, West
 
-## Recent work (November 2026)
+## Recent work
 
 - Published [lib-embedded-c-ci](https://github.com/Dante-138/lib-embedded-c-ci): reusable C11
   modules for firmware, with no dynamic allocation and no vendor SDK, tested on the PC with ASan,
